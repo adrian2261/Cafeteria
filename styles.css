@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f4f1; color: #292929; font-family: Arial, Helvetica, sans-serif; }
+.site-navbar { background: #4b2e1d; }
+.hero-panel { margin: 18px; padding: 27px; background: #fff; color: #292929; border-radius: 14px; border-top: 6px solid #f2c14e; box-shadow: 0 8px 24px rgba(0,0,0,.07); }
+.hero-panel h1 { color: #4b2e1d; font-weight: 700; }
+.hero-panel .lead { color: #626262; }
+.eyebrow { color: #b23a48; font-size: .8rem; font-weight: 700; letter-spacing: .18em; }
+.btn-action { background: #588157; color: #fff; border: 2px solid #588157; padding: 11px 25px; font-weight: 700; }
+.btn-action:disabled { background: #b23a48; border-color: #b23a48; color: #fff; opacity: 1; }
+.btn-bloqueado { background: #b23a48 !important; border-color: #b23a48 !important; color: #fff !important; opacity: 1 !important; }
+.info-card { margin: 8px; padding: 12px; background: #fff; color: #292929; border-radius: 14px; border-bottom: 4px solid #754c24; }
+.info-card h2 { color: #4b2e1d; font-size: 1.25rem; font-weight: 700; }
+.info-card p { margin-bottom: 0; line-height: 1.6; }
+.modal-heading { background: #4b2e1d; color: #fff; }
+footer { color: #666; }

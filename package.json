@@ -1,0 +1,13 @@
+{
+  "name": "cafe_aroma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio demostrativo para una cafetería.",
+  "scripts": {
+    "scss": "node-sass -o css/ scss/",
+    "build": "npm run scss && node scripts/build.js"
+  },
+  "devDependencies": {
+    "node-sass": "^9.0.0"
+  }
+}
